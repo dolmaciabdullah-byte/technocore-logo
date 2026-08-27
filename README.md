@@ -1,5 +1,9 @@
 # Technocore.chat — Logo & Brand Mark
 
+<p align="center">
+  <img src="technocore-stacked-dark.png" alt="Technocore Logo — Stacked Dark" width="380">
+</p>
+
 ## Concept
 
 The Technocore mark visualizes a **networked digital core** — three concentric hexagonal layers connected by structural spokes, with node vertices forming a distributed topology. The design speaks the language of decentralized infrastructure: a central processing nucleus radiating outward through interconnected nodes.
@@ -13,6 +17,33 @@ The Technocore mark visualizes a **networked digital core** — three concentric
 
 **Single accent — the core chip:** One Cyan (#00B4D8) dot at the center. Every other element is structural FLOP Blue (#0466C8). The eye is drawn to this single point of light — the heartbeat of the network.
 
+## Lockups
+
+### Horizontal — Dark
+<img src="technocore-dark-horizontal.png" alt="Dark Horizontal" width="460">
+
+### Horizontal — Light
+<img src="technocore-light-horizontal.png" alt="Light Horizontal" width="460">
+
+### Horizontal — Product (Green Chip)
+<img src="technocore-product-horizontal.png" alt="Product Horizontal" width="460">
+
+### Stacked
+<p>
+  <img src="technocore-stacked-dark.png" alt="Stacked Dark" width="280">
+  &nbsp;&nbsp;
+  <img src="technocore-stacked-light.png" alt="Stacked Light" width="280">
+</p>
+
+### Icon Marks
+<p>
+  <img src="technocore-icon-dark.png" alt="Icon Dark" width="140">
+  &nbsp;
+  <img src="technocore-icon-light.png" alt="Icon Light" width="140">
+  &nbsp;
+  <img src="technocore-icon-product.png" alt="Icon Product" width="140">
+</p>
+
 ## Brand Compliance (Flop Network Guidelines)
 
 - **Palette:** Strictly uses Base (#0A1128), FLOP Blue (#0466C8), Accent Cyan (#00B4D8), Electric Green (#32D74B for product variant), and Ice White (#F5F7FA). No off-palette colors.
@@ -22,27 +53,6 @@ The Technocore mark visualizes a **networked digital core** — three concentric
 - **Green reserved for product:** The Electric Green (#32D74B) chip variant is used exclusively on product-facing surfaces.
 
 ## Included Files
-
-### Horizontal Lockups
-| File | Description |
-|------|-------------|
-| `technocore-dark-horizontal` | Standard lockup on Base (#0A1128) ground with Cyan accent chip |
-| `technocore-light-horizontal` | Standard lockup on Ice White (#F5F7FA) ground |
-| `technocore-product-horizontal` | Product lockup on Base ground with Green accent chip |
-
-### Icon Marks (standalone, no wordmark)
-| File | Description |
-|------|-------------|
-| `technocore-icon-transparent` | Mark only, transparent background |
-| `technocore-icon-dark` | Mark on Base ground, rounded square |
-| `technocore-icon-light` | Mark on Ice White ground, rounded square |
-| `technocore-icon-product` | Mark with Green chip, Base ground, rounded square |
-
-### Stacked Lockups
-| File | Description |
-|------|-------------|
-| `technocore-stacked-dark` | Mark above wordmark, Base ground |
-| `technocore-stacked-light` | Mark above wordmark, Ice White ground |
 
 ### Formats
 Each variant is provided in three formats:
