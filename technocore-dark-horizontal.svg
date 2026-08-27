@@ -1,0 +1,37 @@
+<svg width="460" height="72" viewBox="0 0 460 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="460" height="72" fill="#0A1128"/>
+<g transform="translate(36, 36)">
+  <!-- L3: outermost hex -->
+  <polygon points="0,-32 27.7,-16 27.7,16 0,32 -27.7,16 -27.7,-16"
+           fill="none" stroke="#0466C8" stroke-width="0.8" opacity="0.2"/>
+  <!-- Primary spokes -->
+  <line x1="0" y1="0" x2="27.7" y2="-16" stroke="#0466C8" stroke-width="0.7" opacity="0.18"/>
+  <line x1="0" y1="0" x2="0" y2="32" stroke="#0466C8" stroke-width="0.7" opacity="0.18"/>
+  <line x1="0" y1="0" x2="-27.7" y2="-16" stroke="#0466C8" stroke-width="0.7" opacity="0.18"/>
+  <!-- Secondary spokes -->
+  <line x1="0" y1="0" x2="-27.7" y2="16" stroke="#0466C8" stroke-width="0.5" opacity="0.1"/>
+  <line x1="0" y1="0" x2="27.7" y2="16" stroke="#0466C8" stroke-width="0.5" opacity="0.1"/>
+  <line x1="0" y1="0" x2="0" y2="-32" stroke="#0466C8" stroke-width="0.5" opacity="0.1"/>
+  <!-- L2: mid hex -->
+  <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11"
+           fill="none" stroke="#0466C8" stroke-width="1.5"/>
+  <!-- L1: inner hex -->
+  <polygon points="0,-13 11.3,-6.5 11.3,6.5 0,13 -11.3,6.5 -11.3,-6.5"
+           fill="none" stroke="#0466C8" stroke-width="2" opacity="0.55"/>
+  <!-- Core chip -->
+  <circle cx="0" cy="0" r="4" fill="#00B4D8"/>
+  <!-- L2 vertex nodes -->
+  <circle cx="19" cy="-11" r="2.2" fill="#0466C8"/>
+  <circle cx="19" cy="11" r="1.6" fill="#0466C8" opacity="0.5"/>
+  <circle cx="0" cy="22" r="2.2" fill="#0466C8"/>
+  <circle cx="-19" cy="11" r="1.6" fill="#0466C8" opacity="0.5"/>
+  <circle cx="-19" cy="-11" r="2.2" fill="#0466C8"/>
+  <circle cx="0" cy="-22" r="1.6" fill="#0466C8" opacity="0.5"/>
+  <!-- L3 outer vertex highlights -->
+  <circle cx="27.7" cy="-16" r="1.8" fill="#0466C8" opacity="0.35"/>
+  <circle cx="0" cy="32" r="1.8" fill="#0466C8" opacity="0.35"/>
+  <circle cx="-27.7" cy="-16" r="1.8" fill="#0466C8" opacity="0.35"/>
+</g>
+<text x="84" y="30" font-family="monospace" font-weight="700" font-size="26" fill="#F5F7FA" letter-spacing="-0.02em">technocore</text>
+<text x="84" y="50" font-family="monospace" font-weight="300" font-size="13" fill="#F5F7FA" letter-spacing="0.16em" opacity="0.55">.chat</text>
+</svg>

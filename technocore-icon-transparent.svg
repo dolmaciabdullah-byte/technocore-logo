@@ -1,0 +1,34 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(100, 100)">
+  <!-- L3: outermost hex -->
+  <polygon points="0,-80.0 69.25,-40.0 69.25,40.0 0,80.0 -69.25,40.0 -69.25,-40.0"
+           fill="none" stroke="#0466C8" stroke-width="2.0" opacity="0.2"/>
+  <!-- Primary spokes -->
+  <line x1="0" y1="0" x2="69.25" y2="-40.0" stroke="#0466C8" stroke-width="1.75" opacity="0.18"/>
+  <line x1="0" y1="0" x2="0" y2="80.0" stroke="#0466C8" stroke-width="1.75" opacity="0.18"/>
+  <line x1="0" y1="0" x2="-69.25" y2="-40.0" stroke="#0466C8" stroke-width="1.75" opacity="0.18"/>
+  <!-- Secondary spokes -->
+  <line x1="0" y1="0" x2="-69.25" y2="40.0" stroke="#0466C8" stroke-width="1.25" opacity="0.1"/>
+  <line x1="0" y1="0" x2="69.25" y2="40.0" stroke="#0466C8" stroke-width="1.25" opacity="0.1"/>
+  <line x1="0" y1="0" x2="0" y2="-80.0" stroke="#0466C8" stroke-width="1.25" opacity="0.1"/>
+  <!-- L2: mid hex -->
+  <polygon points="0,-55.0 47.5,-27.5 47.5,27.5 0,55.0 -47.5,27.5 -47.5,-27.5"
+           fill="none" stroke="#0466C8" stroke-width="3.75"/>
+  <!-- L1: inner hex -->
+  <polygon points="0,-32.5 28.25,-16.25 28.25,16.25 0,32.5 -28.25,16.25 -28.25,-16.25"
+           fill="none" stroke="#0466C8" stroke-width="5.0" opacity="0.55"/>
+  <!-- Core chip -->
+  <circle cx="0" cy="0" r="10.0" fill="#00B4D8"/>
+  <!-- L2 vertex nodes -->
+  <circle cx="47.5" cy="-27.5" r="5.5" fill="#0466C8"/>
+  <circle cx="47.5" cy="27.5" r="4.0" fill="#0466C8" opacity="0.5"/>
+  <circle cx="0" cy="55.0" r="5.5" fill="#0466C8"/>
+  <circle cx="-47.5" cy="27.5" r="4.0" fill="#0466C8" opacity="0.5"/>
+  <circle cx="-47.5" cy="-27.5" r="5.5" fill="#0466C8"/>
+  <circle cx="0" cy="-55.0" r="4.0" fill="#0466C8" opacity="0.5"/>
+  <!-- L3 outer vertex highlights -->
+  <circle cx="69.25" cy="-40.0" r="4.5" fill="#0466C8" opacity="0.35"/>
+  <circle cx="0" cy="80.0" r="4.5" fill="#0466C8" opacity="0.35"/>
+  <circle cx="-69.25" cy="-40.0" r="4.5" fill="#0466C8" opacity="0.35"/>
+</g>
+</svg>
